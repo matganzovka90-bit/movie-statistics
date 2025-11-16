@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Alpha Movie 1",
+    "director": "Director B",
+    "year": 2002,
+    "genres": "Fantasy"
+  },
+  {
+    "title": "Alpha Movie 2",
+    "director": "Michael Stone",
+    "year": 1998,
+    "genres": "Crime, Thriller, Adventure"
+  },
+  {
+    "title": "Alpha Movie 3",
+    "director": "Michael Stone",
+    "year": 2014,
+    "genres": "Fantasy, Romance"
+  }
+]

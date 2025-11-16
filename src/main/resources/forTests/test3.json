@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Beta Movie 1018",
+    "director": "Director B",
+    "year": 2014,
+    "genres": "Thriller"
+  },
+  {
+    "title": "Beta Movie 1019",
+    "director": "Director B",
+    "year": 2016,
+    "genres": "Action"
+  },
+  {
+    "title": "Beta Movie 1020",
+    "director": "Director A",
+    "year": 2003,
+    "genres": "Thriller"
+  },
+  {
+    "title": "Beta Movie 1021",
+    "director": "Director B",
+    "year": 1987,
+    "genres": "Comedy"
+  }
+]
